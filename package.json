@@ -1,0 +1,16 @@
+{
+  "name": "expressions",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@google/genai": "^1.15.0",
+    "mime": "^4.0.7"
+  }
+}
